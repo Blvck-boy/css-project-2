@@ -1,494 +1,624 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Nonnie's portfolio</title>
-    <script src="https://kit.fontawesome.com/6254f276af.js" crossorigin="anonymous"></script>
-</head>
+    <script
+      src="https://kit.fontawesome.com/6254f276af.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-<body>
+  <body id="body">
     <!-- header part -->
-    <header>
-        <div>
-            <img src="images/logo.png" alt="logo">
-        </div>
+    <header class="hori">
+      <div>
+        <img id="brandLogo" src="images/logo.png" alt="logo" />
+      </div>
 
-        <nav>
-            <ul>
-                <li><a href="">Home</a></li>
-                <li><a href="">Services</a></li>
-                <li><a href="">About</a></li>
-                <li><a href="">Skills</a></li>
-                <li><a href="">Portfolio</a></li>
-                <li><a href="">Blog</a></li>
-                <li><a href="">Contact</a></li>
-            </ul>
-        </nav>
+      <nav>
+        <ul class="hori">
+          <li class="navItem"><a href="">Home</a></li>
+          <li class="navItem"><a href="">Services</a></li>
+          <li class="navItem"><a href="">About</a></li>
+          <li class="navItem"><a href="">Skills</a></li>
+          <li class="navItem"><a href="">Portfolio</a></li>
+          <li class="navItem"><a href="">Blog</a></li>
+          <li class="navItem"><a href="">Contact</a></li>
+        </ul>
+      </nav>
     </header>
 
     <!-- main part -->
     <main>
-        <!-- Home section -->
-        <section id="Home">
-            <div>
-                <!-- social icon -->
-                <div>
-                    <div class="social"><i class="fa-brands fa-facebook-f"></i></div>
-                    <div class="social"><i class="fa-brands fa-twitter"></i></div>
-                    <div class="social"><i class="fa-brands fa-pinterest-p"></i></div>
-                    <div class="social"><i class="fa-brands fa-instagram"></i></div>
-                    <div class="social"><i class="fa-brands fa-behance"></i></div>
-                </div>
+      <!-- Home section -->
+      <section id="Home">
+        <div id="others">
+          <!-- social icon -->
+          <div id="socialIcons">
+            <div class="social"><i class="fa-brands fa-facebook-f"></i></div>
+            <div class="social"><i class="fa-brands fa-twitter"></i></div>
+            <div class="social"><i class="fa-brands fa-pinterest-p"></i></div>
+            <div class="social"><i class="fa-brands fa-instagram"></i></div>
+            <div class="social"><i class="fa-brands fa-behance"></i></div>
+          </div>
 
-                <h1>I am Jonathanm Doe</h1>
-                <p>i'm Jonathan, professional web developer with long time experience in this field​</p>
+          <div>
+            <h1 id="profileName">I am Jonathan Doe</h1>
+            <p id="para">
+              i'm Jonathan, professional web developer with <br />long time
+              experience in this field​
+            </p>
+          </div>
 
-                <!-- Action buttons -->
-                <div>
-                    <button>My Portfolio</button>
-                    <button><i class="fa-solid fa-play"></i></button>
-                </div>
+          <!-- Action buttons -->
+          <div id="buttons">
+            <button id="button1">My Portfolio</button>
+            <button id="button2"><i class="fa-solid fa-play"></i></button>
+          </div>
+        </div>
+        <!-- image div -->
+        <div>
+          <img id="jonDoe" src="images/man-01.png" alt="" />
+        </div>
+      </section>
+
+      <!-- Services section -->
+      <section id="Services">
+        <div id="myServices">
+          <h4 id="h4">SERVICES</h4>
+          <h1 id="ms">My Services</h1>
+          <p id="p1">
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            <br />industry. Lorem Ipsum standard dummy text.
+          </p>
+          <hr />
+        </div>
+
+        <div id="serviceBottom">
+          <div class="servicesGrid">
+            <!-- Web Development -->
+            <i class="fa-brands fa-github"></i>
+            <h1 class="serviceTxt">Web Development</h1>
+            <p class="serviceP">
+              Lorem Ipsum is simply dummy text of the printing typesetting
+              industry. simply dummy
+            </p>
+          </div>
+
+          <div class="servicesGrid">
+            <!-- Web Design -->
+            <i class="fa-brands fa-codepen"></i>
+            <h1 class="serviceTxt">Web Design</h1>
+            <p class="serviceP">
+              Lorem Ipsum is simply dummy text of the printing typesetting
+              industry. simply dummy
+            </p>
+          </div>
+
+          <div class="servicesGrid">
+            <!-- Video Editing -->
+            <i class="fa-solid fa-file-video"></i>
+            <h1 class="serviceTxt">Video Editing</h1>
+            <p class="serviceP">
+              Lorem Ipsum is simply dummy text of the printing typesetting
+              industry. simply dummy
+            </p>
+          </div>
+
+          <div class="servicesGrid">
+            <!-- Photography -->
+            <i class="fa-solid fa-camera"></i>
+            <h1 class="serviceTxt">Photography</h1>
+            <p class="serviceP">
+              Lorem Ipsum is simply dummy text of the printing typesetting
+              industry. simply dummy
+            </p>
+          </div>
+
+          <div class="servicesGrid">
+            <!-- App Developing -->
+            <i class="fa-brands fa-apple"></i>
+            <h1 class="serviceTxt">App Developing</h1>
+            <p class="serviceP">
+              Lorem Ipsum is simply dummy text of the printing typesetting
+              industry. simply dummy
+            </p>
+          </div>
+
+          <div class="servicesGrid">
+            <!-- SEO Export -->
+            <i class="fa-brands fa-yoast"></i>
+            <h1 class="serviceTxt">SEO Export</h1>
+            <p class="serviceP">
+              Lorem Ipsum is simply dummy text of the printing typesetting
+              industry. simply dummy
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="About">
+        <div id="aboutMeTxt">
+          <!-- About me text -->
+          <h1>About Me</h1>
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            <br />
+            industry. Lorem Ipsum standard dummy text.
+          </p>
+          <hr />
+        </div>
+
+        <div id="aboutBottom">
+          <!-- About image -->
+          <img
+            src="images/me-01-oiscg5p6xhb0wn2ew54ye53hi21rk30p2dh5pmlw5c.png"
+            alt=""
+          />
+          <div id="aboutBottomTxt">
+            <!-- Hi There text -->
+            <h1>Hi There</h1>
+            <p id="pee">
+              In id nulla magna. Nullam posuere fermentum mattis. Nunc id dui at
+              sapien faucibus fermentum ut vel diam. Nullam tempus, nunc id
+              efficitur sagittis, urna est ultricies eros, ac porta sem turpis
+            </p>
+            <br />
+            <p id="pee2">
+              nunc id efficitur sagittis, urna est ultricies eros, ac porta sem
+              turpis porta sem turpis quis leo. Nulla in feugiat elit
+            </p>
+
+            <!-- About info 1 -->
+            <div id="info">
+              <div id="info1">
+                <h3>Name:</h3>
+                <p>Jonathan Doe</p>
+
+                <h3>Email:</h3>
+                <p>example@domain.com</p>
+              </div>
+              <!-- About info 2 -->
+              <div id="info2">
+                <h3>Phone:</h3>
+                <p>+1 023 454 345</p>
+
+                <h3>LinkedIn:</h3>
+                <p>Jonathan_123</p>
+              </div>
             </div>
-            <!-- image div -->
-            <div>
-                <img src="images/man-01.png" alt="">
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills section -->
+      <section id="Skills">
+        <!-- Skills text -->
+        <div id="skillsTxt">
+          <h3>I'M EXPERT ON</h3>
+          <h1>Let's Work Together</h1>
+          <p>
+            Phasellus accumsan scelerisque dolor, quis mattis justo bibendum
+            non. Nulla sollicitudin turpis in enim elementum varius. Vestibulum
+            ante ipsum primis in faucibus orci luctus et ultrices posuere
+            cubilia Curae
+          </p>
+
+          <button>Hire Me Now</button>
+        </div>
+
+        <!-- SKills list -->
+        <div class="skills-container">
+          <div class="skill-item">
+            <div class="skill-name">
+              <span>Node JS</span>
             </div>
-        </section>
-
-        <!-- Services section -->
-        <section id="Services">
-            <div>
-                <h1>My Services</h1>
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum standard dummy
-                    text.</p>
+            <div class="skill-bar-outer">
+              <div class="skill-bar-inner" style="width: 88%">
+                <span class="skill-percentage" style="left: 88%">88%</span>
+              </div>
             </div>
-            <hr>
-            <div>
-                <div>
-                    <!-- Web Development -->
-                    <i class="fa-brands fa-github"></i>
-                    <h1>Web Development</h1>
-                    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
+          </div>
 
-                    <!-- Photography -->
-                    <i class="fa-solid fa-camera"></i>
-                    <h1>Photography</h1>
-                    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
-                </div>
+          <div class="skill-item">
+            <div class="skill-name"><span>Python</span></div>
 
-                <div>
-                    <!-- Web Design -->
-                    <i class="fa-brands fa-codepen"></i>
-                    <h1>Web Design</h1>
-                    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
-
-                    <!-- App Developing -->
-                    <i class="fa-brands fa-apple"></i>
-                    <h1>App Developing</h1>
-                    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
-                </div>
-
-                <div>
-                    <!-- Video Editing -->
-                    <i class="fa-solid fa-file-video"></i>
-                    <h1>Video Editing</h1>
-                    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
-
-                    <!-- SEO Export -->
-                    <i class="fa-brands fa-yoast"></i>
-                    <h1>SEO Export</h1>
-                    <p>Lorem Ipsum is simply dummy text of the printing typesetting industry. simply dummy</p>
-                </div>
+            <div class="skill-bar-outer">
+              <div class="skill-bar-inner" style="width: 81%">
+                <span class="skill-percentage" style="left: 81%">81%</span>
+              </div>
             </div>
-        </section>
+          </div>
 
-        <!-- About Section -->
-        <section id="About">
-            <div>
-                <!-- About me text -->
-                <h1>About Me</h1>
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum standard dummy
-                    text.</p>
-            </div>
-
-            <div>
-                <!-- About image -->
-                <img src="images/me-01-oiscg5p6xhb0wn2ew54ye53hi21rk30p2dh5pmlw5c.png" alt="">
-            </div>
-
-            <div>
-                <!-- Hi There text -->
-                <h1>Hi There</h1>
-                <p>In id nulla magna. Nullam posuere fermentum mattis. Nunc id dui at sapien faucibus fermentum ut vel
-                    diam. Nullam tempus, nunc id efficitur sagittis, urna est ultricies eros, ac porta sem turpis</p>
-                <p>nunc id efficitur sagittis, urna est ultricies eros, ac porta sem turpis porta sem turpis quis leo.
-                    Nulla in feugiat elit</p>
-
-                <!-- About info 1 -->
-                <div>
-                    <h3>Name:</h3>
-                    <p>Jonathan Doe</p>
-
-                    <h3>Email:</h3>
-                    <p>example@domain.com</p>
-                </div>
-                <!-- About info 2 -->
-                <div>
-                    <h3>Phone:</h3>
-                    <p>+1 023 454 345</p>
-
-                    <h3>LinkedIn:</h3>
-                    <p>Jonathan_123</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills section -->
-        <section id="Skills">
-            <!-- Skills text -->
-            <div>
-                <h3>I'M EXPERT ON</h3>
-                <h1>Let's Work Together</h1>
-                <p>Phasellus accumsan scelerisque dolor, quis mattis justo bibendum non. Nulla sollicitudin turpis in
-                    enim elementum varius. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere
-                    cubilia Curae</p>
-
-                <button>Hire Me Now</button>
-            </div>
-
-            <!-- SKills list -->
-            <div class="skills-container">
-                <div class="skill-item">
-                    <span class="skill-name">Node JS</span>
-                    <div class="skill-bar-outer">
-                        <div class="skill-bar-inner" style="width: 88%;">
-                            <span class="skill-percentage">88%</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-item">
-                    <span class="skill-name">Python</span>
-                    <div class="skill-bar-outer">
-                        <div class="skill-bar-inner" style="width: 81%;">
-                            <span class="skill-percentage">81%</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-item">
-                    <span class="skill-name">Laravel</span>
-                    <div class="skill-bar-outer">
-                        <div class="skill-bar-inner" style="width: 70%;">
-                            <span class="skill-percentage">70%</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-item">
-                    <span class="skill-name">SEO</span>
-                    <div class="skill-bar-outer">
-                        <div class="skill-bar-inner" style="width: 90%;">
-                            <span class="skill-percentage">90%</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- portfolio section -->
-        <section id="Portfolio">
-            <!-- portfplio text -->
-            <div>
-                <h1>Portfolio Showcase</h1>
-                <p>We’re a WordPress Theme Development company . With more than ten years of knowledge and expertise.
-                </p>
-            </div>
-            <!-- portfolio pictures -->
-            <div>
-                <div>
-                    <img src="images/rock.jpg" alt="rock">
-                    <img src="images/treasure.jpg" alt="treasure">
-                    <img src="images/pencil.jpg" alt="pencil">
-                </div>
-
-                <div>
-                    <img src="images/in time.jpg" alt="in time">
-                    <img src="images/handcraft.jpg" alt="handcraft">
-                </div>
-
-                <div>
-                    <img src="images/mockup.jpg" alt="mockup">
-                    <img src="images/daily note.jpg" alt="daily note">
-                    <img src="images/focus.jpg" alt="focus">
-                </div>
-            </div>
-        </section>
-
-        <!-- Pricing section -->
-        <section>
-            <!-- pricing text -->
-            <div>
-                <h4>CHOOSE A PLAN</h4>
-                <h1>Pricing Plan</h1>
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum standard dummy
-                    text.</p>
-            </div>
-            <!-- pricing plans -->
-            <div>
-                <div>
-                    <h4>Basic</h4>
-                    <h1>$50</h1>
-                    <p>5GB Storage space</p>
-                    <hr>
-                    <p>20GB Monthly Bandwith</p>
-                    <hr>
-                    <p>My SQL Databases</p>
-                    <hr>
-                    <p>100 Email Accounts</p>
-                    <hr>
-                    <p>10 Free Domain Names</p>
-
-                    <button>Purchase</button>
-                </div>
-
-                <div>
-                    <h4>Standard</h4>
-                    <h1>$80</h1>
-                    <p>5GB Storage space</p>
-                    <hr>
-                    <p>20GB Monthly Bandwith</p>
-                    <hr>
-                    <p>My SQL Databases</p>
-                    <hr>
-                    <p>100 Email Accounts</p>
-                    <hr>
-                    <p>10 Free Domain Names</p>
-
-                    <button>Purchase</button>
-                </div>
-
-                <div>
-                    <h4>Premium</h4>
-                    <h1>$160</h1>
-                    <p>5GB Storage space</p>
-                    <hr>
-                    <p>20GB Monthly Bandwith</p>
-                    <hr>
-                    <p>My SQL Databases</p>
-                    <hr>
-                    <p>100 Email Accounts</p>
-                    <hr>
-                    <p>10 Free Domain Names</p>
-
-                    <button>Purchase</button>
-                </div>
-            </div>
-        </section>
-
-        <!-- Testimonials section -->
-        <section>
-            <!-- testimonial icons -->
-            <div>
-                <div>
-                    <i class="fa-solid fa-users"></i>
-                    <h1>47</h1>
-                    <p>Clients</p>
-                </div>
-
-                <div>
-                    <i class="fa-brands fa-codepen"></i>
-                    <h1>64</h1>
-                    <p>Projects</p>
-                </div>
-
-                <div>
-                    <i class="fa-regular fa-gem"></i>
-                    <h1>16</h1>
-                    <p>Awards</p>
-                </div>
-
-                <div>
-                    <i class="fa-brands fa-github"></i>
-                    <h1>10</h1>
-                    <p>Years of Experience</p>
-                </div>
-            </div>
-            <!-- Testimonial texts -->
-            <div>
-                <div>
-                    <h4>Our Testimonials</h4>
-                    <h1>Happy Clients Say</h1>
-                    <p>Phasellus accumsan scelerisque dolor, quis mattis justo varius. Vestibulum ante ipsum primis in
-                        faucibus orci luctus et ultrices posuere cubilia Curae</p>
-                    <p>enim elementum varius. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere
-                    </p>
-                    <button>Learn More</button>
-                </div>
-
-                <div>
-                    <i class="fa-solid fa-quote-left"></i>
-                    <p>"In promotion and of advertising testimonial show consist of a person's written orsiken statement
-                        extollig the virtue"</p>
-
-                    <div class="rating">
-                        <i class="fas fa-star filled"></i>
-                        <i class="fas fa-star filled"></i>
-                        <i class="fas fa-star filled"></i>
-                        <i class="fas fa-star filled"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-
-                    <div class="profile-card">
-                        <img src="images/1.jpg" alt="pic emaley Mcculloh" class="profile-picture">
-                        <div class="profile-text">
-                            <h2>Emaley Mcculloh</h2>
-                            <p>Founder of Woo</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Blog section -->
-        <section id="Blog">
-            <!-- Blog text -->
-            <div>
-                <h4>LATEST POST</h4>
-                <h1>Latest Blog</h1>
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum standard dummy
-                    text.</p>
+          <div class="skill-item">
+            <div class="skill-name">
+              <span>Laravel</span>
             </div>
 
-            <!-- Blog picture cards -->
-            <div>
-                <!-- Blog picture cards 1 -->
-                <div class="profile-card">
-                    <img src="images/blog-2.jpg" alt="blog-2">
-                    <div class="profile-icon">
-                        <i class="fa-solid fa-user"></i>
-                        <p>By admin</p>
-                    </div>
-
-                    <div class="profile-icon">
-                        <i class="fa-solid fa-calendar"></i>
-                        <p>Tuesday</p>
-                    </div>
-
-                    <div class="profile-icon">
-                        <i class="fa-solid fa-comments"></i>
-                        <p>3</p>
-                    </div>
-
-                    <h2>Ten secrets you will not want to know</h2>
-
-                    <button>Read More</button>
-                </div>
-
-                <!-- Blog picture cards 2 -->
-                <div class="profile-card">
-                    <img src="images/blog-1.jpg" alt="blog-1">
-                    <div class="profile-icon">
-                        <i class="fa-solid fa-user"></i>
-                        <p>By admin</p>
-                    </div>
-
-                    <div class="profile-icon">
-                        <i class="fa-solid fa-calendar"></i>
-                        <p>Wednesday</p>
-                    </div>
-
-                    <div class="profile-icon">
-                        <i class="fa-solid fa-comments"></i>
-                        <p>3</p>
-                    </div>
-
-                    <h2>Ten secrets you will not want to know</h2>
-
-                    <button>Read More</button>
-                </div>
-
-                <!-- Blog picture card 3 -->
-                <div class="profile-card">
-                    <img src="images/blog.jpg" alt="blog">
-                    <div class="profile-icon">
-                        <i class="fa-solid fa-user"></i>
-                        <p>By admin</p>
-                    </div>
-
-                    <div class="profile-icon">
-                        <i class="fa-solid fa-calendar"></i>
-                        <p>Saturday</p>
-                    </div>
-
-                    <div class="profile-icon">
-                        <i class="fa-solid fa-comments"></i>
-                        <p>3</p>
-                    </div>
-
-                    <h2>I must explain to you how all this mistaken idea</h2>
-
-                    <button>Read More</button>
-                </div>
+            <div class="skill-bar-outer">
+              <div class="skill-bar-inner" style="width: 70%">
+                <span class="skill-percentage" style="left: 70%">70%</span>
+              </div>
             </div>
-        </section>
+          </div>
 
-        <!-- Contact section -->
-        <section id="Contact">
-            <!-- contact text -->
-            <div>
-                <h4>HAVE ANY QUERY?</h4>
-                <h1>Contact Me</h1>
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum standard dummy
-                    text.</p>
+          <div class="skill-item">
+            <div class="skill-name"><span>SEO</span></div>
+
+            <div class="skill-bar-outer">
+              <div class="skill-bar-inner" style="width: 90%">
+                <span class="skill-percentage" style="left: 90%">90%</span>
+              </div>
             </div>
-            <!-- contact info -->
-            <div>
-                <div class="contact-location">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <h4>Locate us</h4>
-                    <p>King Street, Melbourne Victoria</p>
-                </div>
+          </div>
+        </div>
+      </section>
 
-                <div class="contact-number">
-                    <i class="fa-solid fa-phone"></i>
-                    <h4>Give us a call</h4>
-                    <p>Office: +01-2345-6789</p>
-                </div>
+      <!-- portfolio section -->
+      <section id="Portfolio">
+        <!-- portfplio text -->
+        <div id="portTxt">
+          <h1>
+            Portfolio <br />
+            Showcase
+          </h1>
+          <p>
+            We’re a WordPress Theme Development company . With more than <br />
+            ten years of knowledge and expertise.
+          </p>
+        </div>
 
-                <div class="contact-mail">
-                    <i class="fa-solid fa-envelope"></i>
-                    <h4>Get in online</h4>
-                    <p>contact@example.com</p>
-                </div>
+        <ul id="portNav">
+          <li class="portNavItems">All Works</li>
+          <li class="portNavItems">Art Direction</li>
+          <li class="portNavItems">Branding</li>
+          <li class="portNavItems">Design</li>
+          <li class="portNavItems">Web</li>
+        </ul>
+        <!-- portfolio pictures -->
+        <div id="portPix">
+          <div class="portPics">
+            <img class="imgs" src="images/rock.jpg" alt="rock" width="325px" />
+            <img
+              class="imgs"
+              src="images/treasure.jpg"
+              alt="treasure"
+              width="325px"
+            />
+            <img
+              class="imgs"
+              src="images/pencil.jpg"
+              alt="pencil"
+              width="325px"
+            />
+          </div>
+
+          <div class="portPics">
+            <img src="images/in time.jpg" alt="in time" width="325px" />
+            <img src="images/handcraft.jpg" alt="handcraft" width="325px" />
+          </div>
+
+          <div class="portPics">
+            <img src="images/mockup.jpg" alt="mockup" width="325px" />
+            <img src="images/daily note.jpg" alt="daily note" width="325px" />
+            <img src="images/focus.jpg" alt="focus" width="325px" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing section -->
+      <section id="pricingSect">
+        <!-- pricing text -->
+        <div id="pricingTxt">
+          <h4>CHOOSE A PLAN</h4>
+          <h1>Pricing Plan</h1>
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            <br> industry. Lorem Ipsum standard dummy text.
+          </p>
+        </div>
+        <!-- pricing plans -->
+        <div>
+          <div>
+            <h4>Basic</h4>
+            <h1>$50</h1>
+            <p>5GB Storage space</p>
+            <hr />
+            <p>20GB Monthly Bandwith</p>
+            <hr />
+            <p>My SQL Databases</p>
+            <hr />
+            <p>100 Email Accounts</p>
+            <hr />
+            <p>10 Free Domain Names</p>
+
+            <button>Purchase</button>
+          </div>
+
+          <div>
+            <h4>Standard</h4>
+            <h1>$80</h1>
+            <p>5GB Storage space</p>
+            <hr />
+            <p>20GB Monthly Bandwith</p>
+            <hr />
+            <p>My SQL Databases</p>
+            <hr />
+            <p>100 Email Accounts</p>
+            <hr />
+            <p>10 Free Domain Names</p>
+
+            <button>Purchase</button>
+          </div>
+
+          <div>
+            <h4>Premium</h4>
+            <h1>$160</h1>
+            <p>5GB Storage space</p>
+            <hr />
+            <p>20GB Monthly Bandwith</p>
+            <hr />
+            <p>My SQL Databases</p>
+            <hr />
+            <p>100 Email Accounts</p>
+            <hr />
+            <p>10 Free Domain Names</p>
+
+            <button>Purchase</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials section -->
+      <section>
+        <!-- testimonial icons -->
+        <div>
+          <div>
+            <i class="fa-solid fa-users"></i>
+            <h1>47</h1>
+            <p>Clients</p>
+          </div>
+
+          <div>
+            <i class="fa-brands fa-codepen"></i>
+            <h1>64</h1>
+            <p>Projects</p>
+          </div>
+
+          <div>
+            <i class="fa-regular fa-gem"></i>
+            <h1>16</h1>
+            <p>Awards</p>
+          </div>
+
+          <div>
+            <i class="fa-brands fa-github"></i>
+            <h1>10</h1>
+            <p>Years of Experience</p>
+          </div>
+        </div>
+        <!-- Testimonial texts -->
+        <div>
+          <div>
+            <h4>Our Testimonials</h4>
+            <h1>Happy Clients Say</h1>
+            <p>
+              Phasellus accumsan scelerisque dolor, quis mattis justo varius.
+              Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+              posuere cubilia Curae
+            </p>
+            <p>
+              enim elementum varius. Vestibulum ante ipsum primis in faucibus
+              orci luctus et ultrices posuere
+            </p>
+            <button>Learn More</button>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-quote-left"></i>
+            <p>
+              "In promotion and of advertising testimonial show consist of a
+              person's written orsiken statement extollig the virtue"
+            </p>
+
+            <div class="rating">
+              <i class="fas fa-star filled"></i>
+              <i class="fas fa-star filled"></i>
+              <i class="fas fa-star filled"></i>
+              <i class="fas fa-star filled"></i>
+              <i class="fas fa-star"></i>
             </div>
 
-            <div>
-                <form action="contact submission">
-                    <label for="name">Your Name</label><br>
-                    <input type="text" name="user-name" id="name" required><br>
-
-                    <label for="Email">Your Email</label><br>
-                    <input type="email" name="user-email" id="email" required><br><br>
-
-                    <label for="subject">Your Subject</label><br>
-                    <input type="text" name="subject" id="subject"><br>
-
-                    <label for="message">Message</label><br>
-                    <textarea name="user-message" id="message" rows="4"></textarea><br><br>
-
-                    <input type="submit" value="Send Message">
-                </form>
+            <div class="profile-card">
+              <img
+                src="images/1.jpg"
+                alt="pic emaley Mcculloh"
+                class="profile-picture"
+              />
+              <div class="profile-text">
+                <h2>Emaley Mcculloh</h2>
+                <p>Founder of Woo</p>
+              </div>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
+      <!-- Blog section -->
+      <section id="Blog">
+        <!-- Blog text -->
+        <div>
+          <h4>LATEST POST</h4>
+          <h1>Latest Blog</h1>
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry. Lorem Ipsum standard dummy text.
+          </p>
+        </div>
+
+        <!-- Blog picture cards -->
+        <div>
+          <!-- Blog picture cards 1 -->
+          <div class="profile-card">
+            <img src="images/blog-2.jpg" alt="blog-2" />
+            <div class="profile-icon">
+              <i class="fa-solid fa-user"></i>
+              <p>By admin</p>
+            </div>
+
+            <div class="profile-icon">
+              <i class="fa-solid fa-calendar"></i>
+              <p>Tuesday</p>
+            </div>
+
+            <div class="profile-icon">
+              <i class="fa-solid fa-comments"></i>
+              <p>3</p>
+            </div>
+
+            <h2>Ten secrets you will not want to know</h2>
+
+            <button>Read More</button>
+          </div>
+
+          <!-- Blog picture cards 2 -->
+          <div class="profile-card">
+            <img src="images/blog-1.jpg" alt="blog-1" />
+            <div class="profile-icon">
+              <i class="fa-solid fa-user"></i>
+              <p>By admin</p>
+            </div>
+
+            <div class="profile-icon">
+              <i class="fa-solid fa-calendar"></i>
+              <p>Wednesday</p>
+            </div>
+
+            <div class="profile-icon">
+              <i class="fa-solid fa-comments"></i>
+              <p>3</p>
+            </div>
+
+            <h2>Ten secrets you will not want to know</h2>
+
+            <button>Read More</button>
+          </div>
+
+          <!-- Blog picture card 3 -->
+          <div class="profile-card">
+            <img src="images/blog.jpg" alt="blog" />
+            <div class="profile-icon">
+              <i class="fa-solid fa-user"></i>
+              <p>By admin</p>
+            </div>
+
+            <div class="profile-icon">
+              <i class="fa-solid fa-calendar"></i>
+              <p>Saturday</p>
+            </div>
+
+            <div class="profile-icon">
+              <i class="fa-solid fa-comments"></i>
+              <p>3</p>
+            </div>
+
+            <h2>I must explain to you how all this mistaken idea</h2>
+
+            <button>Read More</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section id="Contact">
+        <!-- contact text -->
+        <div>
+          <h4>HAVE ANY QUERY?</h4>
+          <h1>Contact Me</h1>
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry. Lorem Ipsum standard dummy text.
+          </p>
+        </div>
+        <!-- contact info -->
+        <div>
+          <div class="contact-location">
+            <i class="fa-solid fa-location-dot"></i>
+            <h4>Locate us</h4>
+            <p>King Street, Melbourne Victoria</p>
+          </div>
+
+          <div class="contact-number">
+            <i class="fa-solid fa-phone"></i>
+            <h4>Give us a call</h4>
+            <p>Office: +01-2345-6789</p>
+          </div>
+
+          <div class="contact-mail">
+            <i class="fa-solid fa-envelope"></i>
+            <h4>Get in online</h4>
+            <p>contact@example.com</p>
+          </div>
+        </div>
+
+        <div>
+          <form action="contact submission">
+            <label for="name">Your Name</label><br />
+            <input type="text" name="user-name" id="name" required /><br />
+
+            <label for="Email">Your Email</label><br />
+            <input
+              type="email"
+              name="user-email"
+              id="email"
+              required
+            /><br /><br />
+
+            <label for="subject">Your Subject</label><br />
+            <input type="text" name="subject" id="subject" /><br />
+
+            <label for="message">Message</label><br />
+            <textarea name="user-message" id="message" rows="4"></textarea
+            ><br /><br />
+
+            <input type="submit" value="Send Message" />
+          </form>
+        </div>
+      </section>
     </main>
 
-
     <!-- footer part -->
-    <footer></footer>
-</body>
-
+    <footer>
+      <!-- logo -->
+      <div>
+        <img src="images/logo.png" alt="ami.ke img" />
+      </div>
+      <!-- footer text -->
+      <div>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+          eiusmod tempor inci- didunt ut labore et dolore magna aliqua. Ut enim
+          ad minim veniam, quis nostrud exe- rcitation ullamco laboris nisi ut
+          aliquip ex ea commodo consequat.
+        </p>
+      </div>
+      <!-- footer social icons -->
+      <div>
+        <div class="social"><i class="fa-brands fa-facebook-f"></i></div>
+        <div class="social"><i class="fa-brands fa-twitter"></i></div>
+        <div class="social"><i class="fa-brands fa-instagram"></i></div>
+        <div class="social"><i class="fa-brands fa-pinterest-p"></i></div>
+      </div>
+    </footer>
+  </body>
 </html>

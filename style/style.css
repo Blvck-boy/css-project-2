@@ -1,0 +1,433 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+header {
+  background-color: #1e2031;
+  padding: 28px 98px;
+}
+
+.hori {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#brandLogo {
+  width: 90px;
+}
+
+.navItem {
+  list-style-type: none;
+  margin-right: 18px;
+}
+
+.navItem a {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+}
+
+#Home {
+  background-color: #1f2235;
+  padding-left: 80px;
+  display: flex;
+}
+
+#others {
+  padding-top: 150px;
+}
+
+#socialIcons {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.social {
+  display: flex;
+  border: 2px solid #ff3f4f;
+  border-radius: 50%;
+  color: white;
+  width: 35px;
+  height: 35px;
+  align-items: center;
+  justify-content: center;
+}
+
+#profileName {
+  padding-top: 40px;
+  font-size: 70px;
+  color: white;
+  font-weight: 500px;
+}
+
+#para {
+  color: white;
+  font-size: 25px;
+  padding-top: 30px;
+}
+
+#buttons {
+  padding: 50px;
+}
+
+#button1 {
+  background-color: #23263b;
+  border: 2px solid #ff3f4f;
+  align-items: center;
+  padding: 12px 30px;
+  border-radius: 20px;
+  color: white;
+}
+
+#button2 {
+  border: 2px solid #ff3f4f;
+  align-items: center;
+  padding: 12px 30px;
+  border-radius: 20px;
+  background-color: #ff3f4f;
+  margin-left: 20px;
+}
+
+#jonDoe {
+  margin-top: 50px;
+  height: 600px;
+  align-items: center;
+  padding-left: 60px;
+}
+
+#Services {
+  background-color: #1e2031;
+}
+
+#myServices {
+  padding-top: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#h4 {
+  color: #ff3f4f;
+  padding-bottom: 30px;
+}
+
+#p1 {
+  text-align: center;
+  padding-top: 15px;
+  color: white;
+  font-size: 15px;
+  padding-bottom: 25px;
+}
+
+#ms {
+  color: white;
+  font-size: 60px;
+}
+
+hr {
+  border: 2px solid #ff3f4f;
+  width: 70px;
+  text-align: center;
+  margin: 16px 0;
+  border-radius: 50px;
+}
+
+.servicesGrid {
+  width: 325px;
+  height: 325px;
+  background-color: #1f2235;
+  margin: 8px;
+  padding: 40px;
+  align-items: center;
+  border-radius: 30px;
+  color: white;
+}
+
+.servicesGrid:hover {
+  background-color: #ff3f4f;
+}
+
+.serviceGrid h1 {
+  padding: 28px 0;
+}
+
+.servicesGrid i {
+  font-size: 35px;
+  padding: 15px;
+  color: #ff3f4f;
+}
+
+.serviceTxt {
+  font-size: 20px;
+  padding-bottom: 20px;
+}
+
+.serviceP {
+  font-size: 14px;
+}
+
+#serviceBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 98px;
+}
+
+.social:hover {
+  background-color: #ff3f4f;
+}
+
+#button1:hover {
+  background-color: #ff3f4f;
+}
+
+.navItem a:hover {
+  color: #ff3f4f;
+}
+
+#About {
+  background-color: #1f2235;
+  padding: 90px;
+  color: white;
+}
+
+#aboutMeTxt {
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#aboutMeTxt h1 {
+  font-size: 60px;
+  padding-bottom: 20px;
+}
+
+#aboutMeTxt p {
+  text-align: center;
+  font-size: 14px;
+}
+
+hr {
+  border: 2px solid #ff3f4f;
+  width: 70px;
+  text-align: center;
+  margin: 16px 0;
+  border-radius: 50px;
+}
+
+#aboutBottom {
+  display: flex;
+  justify-content: center;
+  padding-left: 50px;
+}
+
+#aboutBottomTxt {
+  padding-left: 120px;
+}
+
+#aboutBottomTxt h1 {
+  padding-top: 55px;
+}
+
+#pee {
+  padding-top: 25px;
+}
+
+#pee2 {
+  padding-bottom: 25px;
+}
+
+#info {
+  display: flex;
+}
+
+#info1 h3 {
+  color: #ff3f4f;
+  padding-bottom: 7px;
+}
+
+#info1 p {
+  padding-bottom: 30px;
+}
+
+#info2 {
+  padding-left: 200px;
+}
+
+#info2 h3 {
+  color: #ff3f4f;
+  padding-bottom: 7px;
+}
+#info2 p {
+  padding-bottom: 30px;
+}
+
+#Skills {
+  background-color: #1e2031;
+  display: flex;
+  align-items: center;
+  color: white;
+  padding-left: 90px;
+}
+
+#skillsTxt {
+  margin-right: 80px;
+}
+
+#skillsTxt h3 {
+  color: #ff3f4f;
+  font-size: 15px;
+  padding-top: 50px;
+}
+#skillsTxt h1 {
+  width: 400px;
+  font-size: 60px;
+  padding-top: 30px;
+}
+#skillsTxt p {
+  padding-top: 20px;
+  width: 450px;
+  padding-bottom: 30px;
+}
+
+#skillsTxt button {
+  background-color: #23263b;
+  border: 2px solid #ff3f4f;
+  align-items: center;
+  padding: 12px 30px;
+  border-radius: 20px;
+  color: white;
+  margin-bottom: 50px;
+}
+.skills-container {
+  width: 100%;
+  max-width: 600px;
+}
+.skill-name {
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.skill-bar-outer {
+  height: 6px;
+  width: 100%;
+  background-color: #23263b;
+  border-radius: 5px;
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.skill-bar-inner {
+  height: 4px;
+  background-color: #ff3f4f;
+  position: relative;
+  left: 0;
+  top: 0;
+}
+
+.skill-percentage {
+  position: absolute;
+  top: -39px;
+  transform: translateX(-100%);
+  background: #1f2235;
+  color: black;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  border: 2px solid #d4d4d4;
+  white-space: nowrap;
+  color: #d4d4d4;
+}
+
+.skill-percentage::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-top: 10px solid #ffffff;
+  top: 100%;
+  width: 0;
+  height: 0;
+}
+
+#Portfolio {
+  background-color: #1f2235;
+  color: white;
+  padding: 90px;
+}
+#portTxt {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+#portTxt h1 {
+  font-size: 60px;
+  padding-top: 100px;
+  padding-bottom: 10px;
+}
+#portTxt p {
+  padding-bottom: 200px;
+}
+
+#portNav {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-left: 310px;
+  margin-bottom: 50px;
+  margin-top: -150px;
+}
+
+.portNavItems:hover {
+  background-color: #23263b;
+  border: 1px solid #ff3f4f;
+  align-items: center;
+  padding: 5px 15px;
+  border-radius: 20px;
+  color: white;
+}
+
+#portPix {
+  display: flex;
+}
+.portPics img {
+  border-radius: 20px;
+
+}
+.imgs {
+  margin-right: -89px;
+}
+
+#pricingSect {
+background-color: #1e2031;
+color: white;
+}
+
+#pricingTxt {
+  padding-top: 100px;
+  text-align: center;
+}
+
+#pricingTxt h4 {
+  color: #ff3f4f;
+  padding-bottom: 25px;
+}
+
+#pricingTxt h1 {
+  font-size: 60px;
+  padding-bottom: 15px;
+}
+
